@@ -25,6 +25,9 @@ other|Other request]]></subjects>
                 <add_to_message>1</add_to_message>
                 <prefill_telephone>1</prefill_telephone>
             </general>
+            <urls>
+                <account_contact>help-contact</account_contact>
+            </urls>
         </smc_contact_subjects>
     </default>
 </config>

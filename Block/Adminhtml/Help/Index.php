@@ -85,6 +85,14 @@ class Index extends AbstractHelp
                     ['type' => 'note', 'text' => (string)__('The theme must render the subject field from the module\'s view model; with the module off or the list empty, the field is not shown at all.')],
                 ],
             ],
+            [
+                'id' => 'urls',
+                'title' => (string)__('Address of the contact page in the account'),
+                'blocks' => [
+                    ['type' => 'p', 'text' => (string)__('The contact form of the customer account (Help and contact) is a page of its own. Its address is a setting for each store view (Storefront URLs > Help and Contact Page): write the word in that store\'s language, and the links in the shop and in emails use it as /<key>.')],
+                    ['type' => 'note', 'text' => (string)__('A key that is empty, or not made of lowercase letters, digits and hyphens, falls back to `help-contact`. The native address `/customer/account/?section=contact` keeps working. The public contact page keeps its native address.')],
+                ],
+            ],
         ];
     }
 }

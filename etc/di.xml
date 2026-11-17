@@ -1,0 +1,26 @@
+<?xml version="1.0"?>
+<!--
+/**
+ * ContactSubjects - etc/di.xml.
+ *
+ * @author    Mihai Calin SIMION <simion.mihai.calin@gmail.com> | https://www.smcstylus.com/
+ * @copyright Copyright (c) 2026 Mihai Calin SIMION
+ * @license   MIT, see the LICENSE file
+ * @link      https://github.com/smcstylus/magento2-contact-subjects
+ */
+-->
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:ObjectManager/etc/config.xsd">
+    <!-- The address of the page in each store view's language: the setting holds the URL key (SMCstylus_MainCore localized pages) -->
+    <type name="SMCstylus\MainCore\Model\Url\LocalizedPages">
+        <arguments>
+            <argument name="pages" xsi:type="array">
+                <item name="contactsubjects_account_contact" xsi:type="array">
+                    <item name="config" xsi:type="string">smc_contact_subjects/urls/account_contact</item>
+                    <item name="default" xsi:type="string">help-contact</item>
+                    <item name="route" xsi:type="string">customer/account/index</item>
+                <item name="query" xsi:type="array"><item name="section" xsi:type="string">contact</item></item>
+                </item>
+            </argument>
+        </arguments>
+    </type>
+</config>

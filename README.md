@@ -33,7 +33,7 @@
 
 - Magento Open Source 2.4.6, tested through 2.4.6-p15.
 - PHP 8.1 or later; tested on PHP 8.1.
-- SMCstylus Main Core 1.8.4 or later.
+- SMCstylus Main Core 1.31.0 or later.
 - A theme contact template integrated with the `contact_subjects` view model.
   Integrate the field before enabling the module: validation requires it for native contact emails.
 
@@ -94,6 +94,7 @@ can display customer details. The module adds no customer-data storage or tables
 | Subjects | the eight shipped | One `key|Label` per line; the save is refused for a malformed or repeated key, an empty label or more than 30 lines. |
 | Add the subject to the email | Yes | Writes `Subject: <label>` above the message, in the store's language. |
 | Pre-fill the phone of signed-in customers | Yes | Default shipping, then default billing, then any saved address. |
+| Storefront URLs → Help and Contact Page | `help-contact` | The address of the contact form in the customer account, in each store view's language (e.g. `/ajutor-contact`). The native `/customer/account/?section=contact` keeps working. |
 
 Native contact recipient and delivery settings apply. Settings, Help and About are
 under **SMCstylus Tools → Contact Subjects**, each with its own ACL resource.
