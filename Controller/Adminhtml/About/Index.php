@@ -9,18 +9,27 @@
  */
 declare(strict_types=1);
 namespace SMCstylus\ContactSubjects\Controller\Adminhtml\About;
-class Index extends \Magento\Backend\App\Action
+
+use Magento\Backend\App\Action;
+use Magento\Backend\App\Action\Context;
+use Magento\Framework\View\Result\Page;
+use Magento\Framework\View\Result\PageFactory;
+
+class Index extends Action
 {
     public const ADMIN_RESOURCE = 'SMCstylus_ContactSubjects::about';
-    public function __construct(\Magento\Backend\App\Action\Context $context, private \Magento\Framework\View\Result\PageFactory $pages)
+
+    public function __construct(Context $context, private readonly PageFactory $resultPageFactory)
     {
         parent::__construct($context);
     }
-    public function execute()
+
+    public function execute(): Page
     {
-        $page = $this->pages->create();
+        $page = $this->resultPageFactory->create();
         $page->setActiveMenu(self::ADMIN_RESOURCE);
-        $page->getConfig()->getTitle()->prepend(__('Contact Subjects'));
+        $page->getConfig()->getTitle()->prepend(__('Contact Subjects - About'));
+
         return $page;
     }
 }

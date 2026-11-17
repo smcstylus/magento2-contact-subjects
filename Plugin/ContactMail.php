@@ -13,20 +13,26 @@ namespace SMCstylus\ContactSubjects\Plugin;
 use Magento\Contact\Model\Mail;
 use Magento\Framework\DataObject;
 use Magento\Framework\Exception\LocalizedException;
-use SMCstylus\ContactSubjects\ViewModel\Form;
+use SMCstylus\ContactSubjects\Model\Config;
 use SMCstylus\ContactSubjects\Model\MessageData;
 
 class ContactMail
 {
+    public function __construct(private Config $config) {}
+
     public function beforeSend(Mail $mail, $replyTo, array $variables): array
     {
+        if (!$this->config->isEnabled()) {
+            return [$replyTo, $variables];
+        }
         $data = $variables['data'] ?? null;
         $key = $data instanceof DataObject ? $data->getData('subject') : null;
-        if (!is_string($key) || !isset(Form::SUBJECTS[$key])) {
+        $subjects = $this->config->subjects();
+        if (!is_string($key) || !isset($subjects[$key])) {
             throw new LocalizedException(__('Please select a subject.'));
         }
         // Change only mail variables; native error persistence keeps the original message.
-        $variables['data'] = new MessageData($data->getData(), Form::SUBJECTS[$key]);
+        $variables['data'] = new MessageData($data->getData(), $subjects[$key], $this->config->addToMessage());
         return [$replyTo, $variables];
     }
 }

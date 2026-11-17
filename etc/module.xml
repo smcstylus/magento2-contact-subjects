@@ -10,5 +10,5 @@
  */
 -->
 <config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:Module/etc/module.xsd">
-    <module name="SMCstylus_ContactSubjects" setup_version="1.0.1"><sequence><module name="Magento_Contact"/><module name="Magento_Customer"/><module name="SMCstylus_MainCore"/></sequence></module>
+    <module name="SMCstylus_ContactSubjects" setup_version="1.1.0"><sequence><module name="Magento_Contact"/><module name="Magento_Customer"/><module name="SMCstylus_MainCore"/></sequence></module>
 </config>

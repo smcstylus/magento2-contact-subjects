@@ -12,7 +12,7 @@ namespace SMCstylus\ContactSubjects\Model;
 
 class MessageData extends \Magento\Framework\DataObject
 {
-    public function __construct(array $data, private string $subjectSource)
+    public function __construct(array $data, private string $subjectSource, private bool $prefixMessage = true)
     {
         parent::__construct($data);
     }
@@ -22,7 +22,7 @@ class MessageData extends \Magento\Framework\DataObject
         if ($key === 'subject') {
             return (string)__($this->subjectSource);
         }
-        if ($key === 'comment') {
+        if ($key === 'comment' && $this->prefixMessage) {
             // Native email rendering establishes the store locale after the Mail::send plugin.
             return __('Subject') . ': ' . __($this->subjectSource) . "\n\n" . parent::getData($key, $index);
         }

@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<!--
+/**
+ * Contact Subjects - view/adminhtml/layout/smccontactsubjects_help_index.xml.
+ *
+ * @author    Mihai Calin SIMION <simion.mihai.calin@gmail.com> | https://www.smcstylus.com/
+ * @copyright Copyright (c) 2026 Mihai Calin SIMION
+ * @license   MIT, see the LICENSE file
+ * @link      https://github.com/smcstylus/magento2-contact-subjects
+ */
+-->
+<page xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:View/Layout/etc/page_configuration.xsd">
+    <update handle="smc_admin_page"/>
+    <body>
+        <referenceContainer name="content">
+            <block class="SMCstylus\ContactSubjects\Block\Adminhtml\Help\Index" name="smcstylus.contact_subjects.help" template="SMCstylus_MainCore::help.phtml"/>
+        </referenceContainer>
+    </body>
+</page>

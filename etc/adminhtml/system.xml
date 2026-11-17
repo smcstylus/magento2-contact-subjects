@@ -1,0 +1,52 @@
+<?xml version="1.0"?>
+<!--
+/**
+ * Contact Subjects - etc/adminhtml/system.xml.
+ *
+ * @author    Mihai Calin SIMION <simion.mihai.calin@gmail.com> | https://www.smcstylus.com/
+ * @copyright Copyright (c) 2026 Mihai Calin SIMION
+ * @license   MIT, see the LICENSE file
+ * @link      https://github.com/smcstylus/magento2-contact-subjects
+ */
+-->
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Config:etc/system_file.xsd">
+    <system>
+        <section id="smc_contact_subjects" translate="label" sortOrder="615" showInDefault="1" showInWebsite="0" showInStore="1">
+            <label>Contact Subjects</label>
+            <tab>smcstylus</tab>
+            <resource>SMCstylus_ContactSubjects::config</resource>
+            <group id="general" translate="label" sortOrder="10" showInDefault="1" showInWebsite="0" showInStore="1">
+                <label>Contact form</label>
+                <field id="enabled" translate="label comment" type="select" sortOrder="10" showInDefault="1" showInWebsite="0" showInStore="1">
+                    <label>Require a subject</label>
+                    <source_model>Magento\Config\Model\Config\Source\Yesno</source_model>
+                    <comment>When No, the native contact form and email are left exactly as Magento ships them. Set it per Store View from the scope selector.</comment>
+                </field>
+                <field id="subjects" translate="label comment" type="textarea" sortOrder="20" showInDefault="1" showInWebsite="0" showInStore="1">
+                    <label>Subjects</label>
+                    <backend_model>SMCstylus\ContactSubjects\Model\Config\Backend\Subjects</backend_model>
+                    <comment><![CDATA[One subject per line as <code>key|Label</code>. The key (a-z, 0-9, _ or -) identifies the subject in the form and never changes for a customer; the label is what the customer and the email show. The shipped labels are translated automatically. On a Store View, uncheck Use Default and write the labels in that store's language.]]></comment>
+                    <depends>
+                        <field id="enabled">1</field>
+                    </depends>
+                </field>
+                <field id="add_to_message" translate="label comment" type="select" sortOrder="30" showInDefault="1" showInWebsite="0" showInStore="1">
+                    <label>Add the subject to the email</label>
+                    <source_model>Magento\Config\Model\Config\Source\Yesno</source_model>
+                    <comment>Magento's contact email has no subject line for the message, so the chosen subject is written at the top of the message text, in the store's language.</comment>
+                    <depends>
+                        <field id="enabled">1</field>
+                    </depends>
+                </field>
+                <field id="prefill_telephone" translate="label comment" type="select" sortOrder="40" showInDefault="1" showInWebsite="0" showInStore="1">
+                    <label>Pre-fill the phone of signed-in customers</label>
+                    <source_model>Magento\Config\Model\Config\Source\Yesno</source_model>
+                    <comment>Uses the telephone of the default shipping address, then the default billing address, then any saved address. Guests always see an empty field.</comment>
+                    <depends>
+                        <field id="enabled">1</field>
+                    </depends>
+                </field>
+            </group>
+        </section>
+    </system>
+</config>

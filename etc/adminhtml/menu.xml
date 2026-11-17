@@ -11,5 +11,7 @@
 -->
 <config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Backend:etc/menu.xsd"><menu>
     <add id="SMCstylus_ContactSubjects::section" title="Contact Subjects" module="SMCstylus_ContactSubjects" parent="SMCstylus_MainCore::root" sortOrder="615" resource="Magento_Backend::admin"/>
-    <add id="SMCstylus_ContactSubjects::about" title="About" module="SMCstylus_ContactSubjects" parent="SMCstylus_ContactSubjects::section" action="smccontactsubjects/about/index" sortOrder="10" resource="SMCstylus_ContactSubjects::about"/>
+    <add id="SMCstylus_ContactSubjects::config" title="Settings" module="SMCstylus_ContactSubjects" parent="SMCstylus_ContactSubjects::section" action="adminhtml/system_config/edit/section/smc_contact_subjects" sortOrder="10" resource="SMCstylus_ContactSubjects::config"/>
+    <add id="SMCstylus_ContactSubjects::help" title="Help" module="SMCstylus_ContactSubjects" parent="SMCstylus_ContactSubjects::section" action="smccontactsubjects/help/index" sortOrder="20" resource="SMCstylus_ContactSubjects::help"/>
+    <add id="SMCstylus_ContactSubjects::about" title="About" module="SMCstylus_ContactSubjects" parent="SMCstylus_ContactSubjects::section" action="smccontactsubjects/about/index" sortOrder="30" resource="SMCstylus_ContactSubjects::about"/>
 </menu></config>

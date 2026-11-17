@@ -9,4 +9,11 @@
  * @link      https://github.com/smcstylus/magento2-contact-subjects
  */
 -->
-<page xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:View/Layout/etc/page_configuration.xsd"><update handle="smc_admin_page"/><body><referenceContainer name="content"><block class="Magento\Backend\Block\Template" name="smc.contact.subjects.about" template="SMCstylus_ContactSubjects::about.phtml"/></referenceContainer></body></page>
+<page xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:View/Layout/etc/page_configuration.xsd">
+    <update handle="smc_admin_page"/>
+    <body>
+        <referenceContainer name="content">
+            <block class="SMCstylus\ContactSubjects\Block\Adminhtml\About\Index" name="smcstylus.contact_subjects.about" template="SMCstylus_MainCore::about.phtml"/>
+        </referenceContainer>
+    </body>
+</page>

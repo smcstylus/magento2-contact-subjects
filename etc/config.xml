@@ -1,0 +1,30 @@
+<?xml version="1.0"?>
+<!--
+/**
+ * Contact Subjects - etc/config.xml.
+ *
+ * @author    Mihai Calin SIMION <simion.mihai.calin@gmail.com> | https://www.smcstylus.com/
+ * @copyright Copyright (c) 2026 Mihai Calin SIMION
+ * @license   MIT, see the LICENSE file
+ * @link      https://github.com/smcstylus/magento2-contact-subjects
+ */
+-->
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Store:etc/config.xsd">
+    <default>
+        <smc_contact_subjects>
+            <general>
+                <enabled>1</enabled>
+                <subjects><![CDATA[order|Existing order
+delivery|Delivery and tracking
+return|Return or withdrawal
+warranty|Warranty or damaged product
+products|Products and installation
+payment|Invoice and payment
+account|Account, points or vouchers
+other|Other request]]></subjects>
+                <add_to_message>1</add_to_message>
+                <prefill_telephone>1</prefill_telephone>
+            </general>
+        </smc_contact_subjects>
+    </default>
+</config>

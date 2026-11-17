@@ -9,4 +9,8 @@
  * @link      https://github.com/smcstylus/magento2-contact-subjects
  */
 -->
-<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:Acl/etc/acl.xsd"><acl><resources><resource id="Magento_Backend::admin"><resource id="SMCstylus_MainCore::root"><resource id="SMCstylus_ContactSubjects::root" title="Contact Subjects" sortOrder="615"><resource id="SMCstylus_ContactSubjects::about" title="About Page" sortOrder="10"/></resource></resource></resource></resources></acl></config>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:Acl/etc/acl.xsd"><acl><resources><resource id="Magento_Backend::admin"><resource id="SMCstylus_MainCore::root"><resource id="SMCstylus_ContactSubjects::root" title="Contact Subjects" sortOrder="615">
+    <resource id="SMCstylus_ContactSubjects::config" title="Configuration" sortOrder="10"/>
+    <resource id="SMCstylus_ContactSubjects::help" title="Help" sortOrder="20"/>
+    <resource id="SMCstylus_ContactSubjects::about" title="About Page" sortOrder="30"/>
+</resource></resource></resource></resources></acl></config>
