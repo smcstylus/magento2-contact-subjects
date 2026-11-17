@@ -1,0 +1,12 @@
+<?php /**
+ * Contact Subjects - view/adminhtml/templates/about.phtml.
+ *
+ * @author    Mihai Calin SIMION <simion.mihai.calin@gmail.com> | https://www.smcstylus.com/
+ * @copyright Copyright (c) 2026 Mihai Calin SIMION
+ * @license   MIT, see the LICENSE file
+ * @link      https://github.com/smcstylus/magento2-contact-subjects
+ */
+/** @var \Magento\Backend\Block\Template $block */ ?>
+<h2><?= $block->escapeHtml(__('Contact Subjects')) ?> 1.0.1</h2>
+<p><?= $block->escapeHtml(__('Requires a valid subject before sending the native contact email. The subject is included above the message.')) ?></p>
+<p><?= $block->escapeHtml(__('The contact form must use the contact_subjects view model and submit the subject field. Disabling the module restores native behavior. No customer data is stored by this module.')) ?></p>

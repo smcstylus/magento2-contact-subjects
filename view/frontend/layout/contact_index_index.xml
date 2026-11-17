@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+<!--
+/**
+ * Contact Subjects - view/frontend/layout/contact_index_index.xml.
+ *
+ * @author    Mihai Calin SIMION <simion.mihai.calin@gmail.com> | https://www.smcstylus.com/
+ * @copyright Copyright (c) 2026 Mihai Calin SIMION
+ * @license   MIT, see the LICENSE file
+ * @link      https://github.com/smcstylus/magento2-contact-subjects
+ */
+-->
+<page xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:View/Layout/etc/page_configuration.xsd">
+    <!-- The form contains session data, so the public contact page must bypass full-page caching. -->
+    <body><referenceContainer name="content"><block class="Magento\Framework\View\Element\Template" name="smc.contact.private" cacheable="false"/></referenceContainer></body>
+</page>

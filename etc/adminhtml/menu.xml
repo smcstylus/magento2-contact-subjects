@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+<!--
+/**
+ * Contact Subjects - etc/adminhtml/menu.xml.
+ *
+ * @author    Mihai Calin SIMION <simion.mihai.calin@gmail.com> | https://www.smcstylus.com/
+ * @copyright Copyright (c) 2026 Mihai Calin SIMION
+ * @license   MIT, see the LICENSE file
+ * @link      https://github.com/smcstylus/magento2-contact-subjects
+ */
+-->
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Backend:etc/menu.xsd"><menu>
+    <add id="SMCstylus_ContactSubjects::section" title="Contact Subjects" module="SMCstylus_ContactSubjects" parent="SMCstylus_MainCore::root" sortOrder="615" resource="Magento_Backend::admin"/>
+    <add id="SMCstylus_ContactSubjects::about" title="About" module="SMCstylus_ContactSubjects" parent="SMCstylus_ContactSubjects::section" action="smccontactsubjects/about/index" sortOrder="10" resource="SMCstylus_ContactSubjects::about"/>
+</menu></config>

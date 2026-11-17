@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+<!--
+/**
+ * Contact Subjects - etc/frontend/di.xml.
+ *
+ * @author    Mihai Calin SIMION <simion.mihai.calin@gmail.com> | https://www.smcstylus.com/
+ * @copyright Copyright (c) 2026 Mihai Calin SIMION
+ * @license   MIT, see the LICENSE file
+ * @link      https://github.com/smcstylus/magento2-contact-subjects
+ */
+-->
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:ObjectManager/etc/config.xsd">
+    <type name="Magento\Contact\Model\Mail"><plugin name="smc_contact_subject" type="SMCstylus\ContactSubjects\Plugin\ContactMail"/></type>
+    <type name="Magento\Contact\Block\ContactForm"><plugin name="smc_contact_form_data" type="SMCstylus\ContactSubjects\Plugin\FormData"/></type>
+</config>

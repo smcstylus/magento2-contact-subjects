@@ -1,0 +1,21 @@
+{
+  "name": "smcstylus/module-contact-subjects",
+  "description": "Required subjects and customer telephone for the native Magento contact form.",
+  "type": "magento2-module",
+  "version": "1.0.1",
+  "license": "MIT",
+  "authors": [{"name": "Mihai Calin SIMION", "email": "simion.mihai.calin@gmail.com", "homepage": "https://www.smcstylus.com/", "role": "Developer"}],
+  "require": {"php": ">=8.1", "magento/module-contact": "*", "magento/module-customer": "*", "smcstylus/module-main-core": ">=1.8.4"},
+  "autoload": {"files": ["registration.php"], "psr-4": {"SMCstylus\\ContactSubjects\\": ""}},
+  "extra": {"smcstylus": {
+    "menu_group": "content", "icon_class": "ri-mail-send-line", "release_date": "2026-11-17",
+    "magento": {"min": "2.4.6", "maxTested": "2.4.6-p15"},
+    "php": {"min": "8.1", "maxTested": "8.1"},
+    "requires": ["SMCstylus_MainCore>=1.8.4"],
+    "urls": {
+      "repository": "https://github.com/smcstylus/magento2-contact-subjects",
+      "docs": "https://github.com/smcstylus/magento2-contact-subjects#readme",
+      "changelog": "https://github.com/smcstylus/magento2-contact-subjects/blob/main/CHANGELOG.md"
+    }
+  }}
+}
